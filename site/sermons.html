@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sermons – Covenant Reformed Church | 恩约归正教会</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+SC:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/utilities.css">
+
+  <!-- Page-specific styles for sermon cards -->
+  <style>
+    .search{max-width:520px; width:100%; margin: 0 auto}
+    .search input{
+      width:100%; padding:.75rem 1rem; border:1px solid var(--line); border-radius:12px; background:#fff;
+    }
+
+    .sermon-list{list-style:none; padding:0; margin:0}
+    .sermon-item{margin-bottom:1rem}
+
+    /* Card layout similar to your reference */
+    .sermon-card{
+      display:grid;
+      grid-template-columns: 160px 1fr auto;
+      gap:1rem;
+      align-items:center;
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:1rem;
+      background:#fff;
+    }
+    @media (max-width:900px){
+      .sermon-card{
+        grid-template-columns: 120px 1fr;
+      }
+      .sermon-actions{grid-column:1 / -1; justify-content:flex-start}
+    }
+
+    .thumb{
+      width:100%; aspect-ratio:16/10; display:block; border-radius:12px; object-fit:cover; background:#f3f4f6;
+    }
+    .thumb.fallback{
+      display:grid; place-items:center; color:#94a3b8; font-weight:600; font-size:.9rem;
+    }
+
+    .sermon-title{font-size:clamp(20px,2.6vw,28px); margin:0; color:var(--brand-800)}
+    .sermon-meta{display:flex; gap:.75rem; flex-wrap:wrap; color:var(--muted); font-size:.95rem; margin-top:.35rem}
+    .sermon-meta .dot::before{content:"•"; margin:0 .5rem; color:#cbd5e1}
+
+    .sermon-actions{display:flex; gap:.75rem; justify-content:flex-end}
+    .btn-outline.icon::before{content:"🔊"; margin-right:.45rem}
+    .btn-solid.icon::before{content:"▶"; margin-right:.45rem}
+    .btn-outline.icon.video::before{content:"▶"}
+  </style>
+</head>
+<body>
+  <div class="page-bg" style="--page-bg:url('../img/hero.jpg')"></div>
+
+  <div id="site-header"></div>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="center reveal">Sermons | 讲道</h1>
+
+      <!-- Search only -->
+      <div class="search reveal mt-2">
+        <input id="sermon-search" type="search" placeholder="Search title / speaker / scripture / service… 搜索讲道…" />
+      </div>
+
+      <ul id="sermon-list" class="sermon-list mt-4 reveal"></ul>
+      <p id="sermon-empty" class="muted mt-2" style="display:none">No sermons match your search.</p>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../js/main.js"></script>
+  <script src="../js/reveal.js"></script>
+  <script src="../js/sermons.js"></script>
+</body>
+</html>

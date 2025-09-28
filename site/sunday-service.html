@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sunday Service – Covenant Reformed Church | 恩约归正教会</title>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+SC:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Styles -->
+  <link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/utilities.css">
+
+  <!-- Page-specific tweaks -->
+  <style>
+    .service-time{
+      font-weight: 700;
+      color: var(--brand-800);
+      font-size: clamp(20px, 2.6vw, 26px);
+      letter-spacing: .2px;
+      text-align:center;
+    }
+    .map-card{
+      border:1px solid var(--line);
+      border-radius:12px;
+      overflow:hidden;
+      height: 320px;
+    }
+    @media (max-width: 640px){
+      .map-card{ height: 240px; }
+    }
+    .map-card iframe{ width:100%; height:100%; border:0; display:block; }
+
+    /* Ride share section */
+    .rs-grid{ display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+    @media (max-width:900px){ .rs-grid{ grid-template-columns:1fr; } }
+    .rs-card .desc{ color:var(--muted); margin-top:.35rem; }
+    .note{ font-size:.95rem; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <!-- Full-page background -->
+  <div class="page-bg" style="--page-bg:url('../img/hero.jpg')"></div>
+
+  <!-- Shared header -->
+  <div id="site-header"></div>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="center reveal">Sunday Service | 主日崇拜</h1>
+
+      <!-- Bigger time line -->
+      <p class="service-time mt-2 reveal">
+        主日崇拜：09:30–11:00 &nbsp;|&nbsp; Sunday Service: 09:30–11:00
+      </p>
+
+      <!-- Map (smaller, responsive) -->
+      <section class="reveal mt-4">
+        <div class="map-card">
+          <iframe title="Church location map"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Cornerstone%20Millfield%20Ln%2C%20York%20YO10%203AP&output=embed"></iframe>
+        </div>
+      </section>
+
+      <!-- RIDE SHARE / 搭车互助 -->
+      <section id="rideshare" class="reveal mt-6">
+        <div class="section-header">
+          <h2>Ride Share | 搭车互助</h2>
+          <div class="section-sub">Sign up to request or offer a ride · 登记需要或提供搭车</div>
+        </div>
+
+        <div class="rs-grid mt-3">
+          <!-- Need a ride -->
+          <div class="card rs-card">
+            <h3>Need a ride? | 我需要搭车</h3>
+            <p class="desc">
+              Tell us your pickup area and time window. 我们会联系安排。
+            </p>
+            <div class="mt-2">
+              <!-- TODO: Replace the link with your real form URL -->
+              <a class="btn btn-solid" href="https://forms.gle/Rq1toGUSLM3PMPab9" target="_blank" rel="noopener">
+                Fill the form / 填写表单
+              </a>
+            </div>
+          </div>
+
+          <!-- Can give a ride -->
+          <div class="card rs-card">
+            <h3>Can give a ride? | 我可以提供搭车</h3>
+            <p class="desc">
+              Share available seats, route, and time. 告诉我们座位与路线。
+            </p>
+            <div class="mt-2">
+              <!-- TODO: Replace the link with your real form URL -->
+              <a class="btn btn-outline" href="https://forms.gle/79qcB2jiwYwq1m9F8" target="_blank" rel="noopener">
+                Volunteer / 登记提供
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Optional notes / guidance -->
+        <div class="card mt-3">
+          <h3>Guidelines | 注意事项</h3>
+          <ul class="mt-1 note">
+            <li>Only use this for church activities. 仅用于教会相关出行。</li>
+            <li>Drivers must have valid license & insurance. 司机须持有效驾照与保险。</li>
+            <li>Confirm pickup details the day before. 请在前一天确认上车细节。</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Shared footer -->
+  <div id="site-footer"></div>
+
+  <!-- Scripts (order matters) -->
+  <script src="../js/main.js"></script>
+  <script src="../js/reveal.js"></script>
+</body>
+</html>
