@@ -18,17 +18,6 @@
       letter-spacing: .2px;
       text-align:center;
     }
-    .map-card{
-      border:1px solid var(--line);
-      border-radius:12px;
-      overflow:hidden;
-      height: 320px;
-    }
-    @media (max-width: 640px){
-      .map-card{ height: 240px; }
-    }
-    .map-card iframe{ width:100%; height:100%; border:0; display:block; }
-
     /* Ride share section */
     .rs-grid{ display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
     @media (max-width:900px){ .rs-grid{ grid-template-columns:1fr; } }
@@ -52,14 +41,7 @@
         主日崇拜：09:30–11:00 &nbsp;|&nbsp; Sunday Service: 09:30–11:00
       </p>
 
-      <!-- Map (smaller, responsive) -->
-      <section class="reveal mt-4">
-        <div class="map-card">
-          <iframe title="Church location map"
-            loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-            src="https://www.google.com/maps?q=Cornerstone%20Millfield%20Ln%2C%20York%20YO10%203AP&output=embed"></iframe>
-        </div>
-      </section>
+      <!-- (Map removed) -->
 
       <!-- RIDE SHARE / 搭车互助 -->
       <section id="rideshare" class="reveal mt-6">
@@ -76,7 +58,6 @@
               Tell us your pickup area and time window. 我们会联系安排。
             </p>
             <div class="mt-2">
-              <!-- TODO: Replace the link with your real form URL -->
               <a class="btn btn-solid" href="https://forms.gle/Rq1toGUSLM3PMPab9" target="_blank" rel="noopener">
                 Fill the form / 填写表单
               </a>
@@ -90,7 +71,6 @@
               Share available seats, route, and time. 告诉我们座位与路线。
             </p>
             <div class="mt-2">
-              <!-- TODO: Replace the link with your real form URL -->
               <a class="btn btn-outline" href="https://forms.gle/79qcB2jiwYwq1m9F8" target="_blank" rel="noopener">
                 Volunteer / 登记提供
               </a>
